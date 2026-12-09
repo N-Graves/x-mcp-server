@@ -1,5 +1,7 @@
 # x-mcp-server
 
+[![CI](https://github.com/N-Graves/x-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/x-mcp-server/actions/workflows/ci.yml)
+
 A [Model Context Protocol](https://modelcontextprotocol.io) server for the **X API v2**.
 
 **175 of X's 190 published operations** are reachable. The 15 that are not are the streaming endpoints, excluded for a reason no access tier changes.
